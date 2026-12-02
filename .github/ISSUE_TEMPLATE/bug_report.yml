@@ -1,0 +1,45 @@
+name: Report a bug
+description: Something in the OppAlerts Edge extension does not work.
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: input
+    id: edge_version
+    attributes:
+      label: Edge version
+      description: Open edge://settings/help and copy the version number.
+      placeholder: "143.0.3650.66"
+    validations:
+      required: true
+  - type: input
+    id: extension_version
+    attributes:
+      label: Extension version
+      description: Open edge://extensions and copy the version on the OppAlerts card.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Website
+      description: The address of the page where the bug happens.
+      placeholder: "https://example.com/page"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: What you did, what you expected, and what happened.
+      placeholder: |
+        1. I opened the side panel.
+        2. I clicked "Show history".
+        3. I expected the chart. I saw an error.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot (optional)
+      description: Drag a screenshot here. Do not include passwords or private data.
